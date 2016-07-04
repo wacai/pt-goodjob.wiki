@@ -19,7 +19,7 @@
    而通过配置分片参数(建议json格式)可以分到不同机器同时执行，在执行节点通过参数的不同查询出不同的数据执行。
    如下图，有4个参数，就会同时发到4台机器执行，如果执行节点数少于4台，有可能一台机器会接到多个执行job
 ```
-![image](http://git.caimi-inc.com/pt/goodjob/uploads/75fcdbdaba6112500bf19802021a5d10/image.png)
+![分片](https://github.com/wacai/pt-goodjob/blob/master/config/img/faq_001.png)
 
 
 ### 4. 任务跳过是什么鬼？
