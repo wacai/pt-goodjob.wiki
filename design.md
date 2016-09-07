@@ -37,6 +37,15 @@
 
 ![修改任务](https://github.com/wacai/pt-goodjob/blob/master/config/img/design_004.png)
 
+* 添加任务依赖
+
+![任务依赖](https://github.com/wacai/pt-goodjob/blob/master/config/img/faq_005.png)
+
 * 执行日志
 
 ![执行日志](https://github.com/wacai/pt-goodjob/blob/master/config/img/design_005.png)
+
+
+* 执行日志-job日志
+
+![job日志](https://github.com/wacai/pt-goodjob/blob/master/config/img/faq_006.png)
