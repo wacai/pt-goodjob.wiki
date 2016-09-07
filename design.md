@@ -7,14 +7,20 @@
    4. 没有统一控台进行管理
    5. 调度线程不够导致misfire
    6. 不能多节点并行处理任务
-   7. 服务治理
+   7. 任务依赖
+   8. 服务治理
 
 ### 设计
 ####
    1. 采用quartz来触发job
    2. 远程调用采用dubbo，重写路由规则
    3. 自定义数据库
-![设计](https://github.com/wacai/pt-goodjob/blob/master/config/img/design_001.jpg)
+![架构设计](https://github.com/wacai/pt-goodjob/blob/master/config/img/design_001.jpg)
+
+####
+   任务依赖设计
+![任务依赖](https://github.com/wacai/pt-goodjob/blob/master/config/img/design_006.jpg)
+
 
 
 ### 部分操作界面
